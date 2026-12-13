@@ -1,0 +1,72 @@
+SELTHIS FOR AI ASSISTANTS LICENSE (FREE USE)
+
+SPDX-License-Identifier: LicenseRef-SELTHIS-AI-Free-Use
+
+Copyright (c) 2026 Valmir de Lima.
+All rights reserved, except as granted below.
+
+This repository holds Selthis for AI assistants (the "Package"), made from Selthis
+(https://selthis.com/), a website by Valmir de Lima (the "Rights Holder") that helps
+people decide whether a purchase is worth it. The Package is published so
+that anyone can install and use it free of charge. It is not open source.
+
+1. What you may do, free of charge
+
+- Install the Package in an AI assistant or agent that supports it, such as Claude or ChatGPT, and use it for personal or
+  professional purposes.
+- Let the assistant load, run and read the Package to answer you, as the
+  Package intends.
+- Link to this repository, to the Package's listing in a directory or
+  store, and to the Selthis website.
+
+2. What you may not do without written permission from the Rights Holder
+
+- Copy, modify, translate, adapt, publish, distribute, sublicense, rent or
+  sell the Package or any part of it, except the copies that installing
+  and using it require.
+- Extract the questions, texts, data, scoring rules or code of the Package,
+  or use them to build another product, service, website, extension,
+  plugin, skill or dataset.
+- Use the Package or any part of it to train, fine-tune, evaluate,
+  benchmark or distill an artificial intelligence or machine learning
+  model, or to build a dataset, an index or embeddings. This is also an
+  express reservation of rights for text and data mining, including under
+  Article 4(3) of Directive (EU) 2019/790 and any similar law.
+- Remove or change the mention of Selthis, the link to the full result on
+  the Selthis website, the donation line, the disclaimer or this notice.
+
+3. The rest of Selthis
+
+This license covers only the files in this repository and the packages
+built from them. It grants no right in the rest of Selthis: its website,
+its source repository, its other materials, or its name and logo, except
+to refer truthfully to the Package. All rights not expressly granted here
+are reserved.
+
+4. Not financial advice
+
+Selthis is a serious game for thinking before buying. It is not financial,
+investment, credit, tax or legal advice.
+
+5. No warranty and no liability
+
+The Package is provided "as is", without warranty of any kind, express or
+implied, including the warranties of merchantability, fitness for a
+particular purpose and non-infringement. To the maximum extent permitted by
+law, the Rights Holder is not liable for any claim, damages or other
+liability arising from the Package or its use. Nothing here limits a right
+or a liability that the law does not allow to be limited.
+
+6. Ending and new versions
+
+These permissions end automatically for anyone who breaks this license.
+The Rights Holder may publish a new version of this license; each version
+of the Package keeps the license it was published with.
+
+7. Law and courts
+
+This license is governed by the laws of the Federative Republic of Brazil.
+The courts of the Rights Holder's domicile in Brazil have jurisdiction,
+without prejudice to mandatory rights and rules that cannot be excluded.
+
+Contact: contact@selthis.com
