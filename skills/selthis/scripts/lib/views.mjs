@@ -127,11 +127,13 @@ export function resultView(say, { r, voice, caseCfg: c, science }) {
 }
 
 // ---- A doação, no fim do resultado. Pix só para quem está usando uma moeda da lista dele (reais), em qualquer idioma;
-// os outros vão direto aos links, e cada link leva o nome que tem em config/donations.json. generous: a piada de quem quase não precisa e paga com folga (engine.mjs). ----
+// os outros vão direto aos links, e cada link leva o nome que tem em config/donations.json. Para quem não usa a moeda do
+// link, a frase diz também o mínimo na moeda de referência (donations.reference: cerca de US$ 5), que é o que a pessoa conhece;
+// o valor do link ({min}) é o que a página de doação mostra. generous: a piada de quem quase não precisa e paga com folga (engine.mjs). ----
 export function donateView({ t, money }, { generous, donations, currency }) {
   const pix = donations.enabled && donations.pix?.enabled && donations.pix.currencies.includes(currency) ? donations.pix : null;
   return {
-    text: t(`donate.${generous ? 'generous' : 'text'}${pix ? 'Pix' : ''}`, { min: money(donations.minimum, donations.currency, 3) }),
+    text: t(`donate.${generous ? 'generous' : 'text'}${pix ? 'Pix' : ''}`, { min: money(donations.minimum, donations.currency, 3), ref: money(donations.reference.amount, donations.reference.currency, 3) }),
     soon: donations.enabled ? null : t('donate.soon'),
     button: t('donate.button'), links: donations.links,
     pix: pix && { qr: pix.qr, payload: pix.payload, label: t('donate.pix'), alt: t('donate.pixAlt'), hint: t('donate.pixHint'), copy: t('donate.pixCopy'), copied: t('donate.pixCopied') },
