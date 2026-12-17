@@ -7,9 +7,9 @@ This plugin brings Selthis to your assistant. The assistant asks the same questi
 - **Languages:** English, Português, Español, Deutsch, Français, Italiano, 日本語, 中文, 한국어, العربية, Nederlands, Polski.
 - **What it runs and reads:** a Node.js script that works offline, with the questions, the engine and the texts packaged here. If your assistant can open web pages, it may read the public files at https://selthis.com/ai/index.json to check whether this plugin is up to date; it sends nothing to Selthis.
 - **Privacy:** Selthis receives nothing from your conversation, which stays between you and your assistant, under its own terms. The Selthis website itself uses no AI and talks to no AI. The full-result link keeps your answers after the “#”, a part of the address that browsers never send to the server, and the site clears it as soon as it opens.
-- **No ads, no sign-up:** Selthis is free and runs on donations. If it helped, you can chip in from R$ 5. Ko-fi: https://ko-fi.com/selthis
+- **No ads, no sign-up:** Selthis is free and runs on donations. If it helped, you can chip in from R$ 29. Stripe: https://donate.stripe.com/00w3cvdAJ0u49K99Nv4AU00
 - **Not financial advice:** Selthis is a serious game for thinking before buying.
 
-Contact: contact@selthis.com · Version 2.25.0
+Contact: contact@selthis.com · Version 2.29.0
 
 This repository is generated from the private source of Selthis and published as is, so that anyone can see exactly what the plugin runs. Pull requests are not merged. To report a security problem, see SECURITY.md.
